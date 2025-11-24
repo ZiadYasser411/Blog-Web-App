@@ -38,3 +38,11 @@ A minimalist, **server-action–driven** blog app with users, posts, comments, l
 - Callbacks:
   - jwt → token.id = user.id
   - session → (session.user as any).id = token.id
+
+screenshots:
+<img width="1919" height="1023" alt="image" src="https://github.com/user-attachments/assets/4c806460-b9bb-4df5-b654-3a8734734542" />
+<img width="1919" height="1023" alt="image" src="https://github.com/user-attachments/assets/8cac79da-3ec7-4977-b355-75b83e3a13c4" />
+<img width="1919" height="1023" alt="image" src="https://github.com/user-attachments/assets/17d610ae-047d-4b46-b87d-ecfda8b6401a" />
+<img width="1919" height="1023" alt="image" src="https://github.com/user-attachments/assets/363310dd-6421-41b7-9509-70370a3d176e" />
+<img width="1200" height="432" alt="image" src="https://github.com/user-attachments/assets/34fefd78-6e48-4c4a-9167-bfa475aaa06a" />
+
